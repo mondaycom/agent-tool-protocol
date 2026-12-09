@@ -12,6 +12,7 @@ jobs:
   publish:
     name: Publish ATP Ecosystem to NPM
     runs-on: ubuntu-latest
+    environment: npm-publish # npm trusted publisher is bound to this environment
     permissions:
       contents: read
       id-token: write # needed for provenance data generation
