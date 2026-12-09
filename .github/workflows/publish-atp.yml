@@ -27,7 +27,7 @@ jobs:
       - name: Install Node
         uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24 # bundles npm >= 11.5.1, needed for npm trusted publishing (OIDC)
           registry-url: https://registry.npmjs.org/
 
       - name: Enable Corepack
