@@ -1,6 +1,6 @@
 {
 	"name": "@mondaydotcomorg/atp-langchain",
-	"version": "0.27.2-beta.0",
+	"version": "0.27.2",
 	"description": "LangChain integration for Agent Tool Protocol",
 	"type": "module",
 	"main": "./dist/index.cjs",
@@ -44,9 +44,9 @@
 	"license": "MIT",
 	"dependencies": {
 		"@langchain/core": "^1.1.5",
-		"@mondaydotcomorg/atp-client": "0.24.2-beta.0",
-		"@mondaydotcomorg/atp-protocol": "0.22.5-beta.0",
-		"@mondaydotcomorg/atp-runtime": "0.22.5-beta.0",
+		"@mondaydotcomorg/atp-client": "0.24.2",
+		"@mondaydotcomorg/atp-protocol": "0.22.5",
+		"@mondaydotcomorg/atp-runtime": "0.22.5",
 		"json-schema-to-zod": "^2.6.1",
 		"langchain": "^1.2.0"
 	},
