@@ -91,7 +91,7 @@ jobs:
 
       - name: Version packages (prerelease)
         if: ${{ !inputs.skip_version }}
-        run: yarn nx release version prerelease --preid=${{ inputs.preid }}
+        run: yarn nx release version prerelease --preid=${{ inputs.preid }} --git-push=false # nx.json has git.push=true; the next step pushes unless skip_git_push
         shell: bash
 
       - name: Push version commit and tags
